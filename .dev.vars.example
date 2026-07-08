@@ -1,0 +1,15 @@
+# Cloudflare Access configuration for local `wrangler dev`.
+# Copy this file to `.dev.vars` (git-ignored) and fill in real values.
+# For production, set the same keys as secrets:
+#   wrangler secret put TEAM_DOMAIN
+#   wrangler secret put POLICY_AUD_PROD
+#   wrangler secret put POLICY_AUD_PREVIEW
+
+# Cloudflare Access team domain.
+TEAM_DOMAIN="https://<team-name>.cloudflareaccess.com"
+
+# Application Audience (AUD) tag of the production Access application.
+POLICY_AUD_PROD="<production-aud-tag>"
+
+# Application Audience (AUD) tag of the preview Access application.
+POLICY_AUD_PREVIEW="<preview-aud-tag>"
