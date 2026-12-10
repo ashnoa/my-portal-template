@@ -21,7 +21,7 @@ Access アプリや AUD がまだ存在しない状態からのセットアッ�
 
 ```bash
 git clone <this-repo-url>
-cd my-portal
+cd my-portal-template
 npm install
 ```
 
