@@ -11,7 +11,7 @@ Access アプリや AUD がまだ存在しない状態からのセットアッ�
 - Cloudflare アカウント（Workers 無料枠で可）。
 - **Zero Trust が有効化**され、チーム名（team name）が設定済みであること。未設定なら Cloudflare ダッシュボード → **Zero Trust** から初回セットアップでチーム名を決める。これが `TEAM_DOMAIN`（`https://<team-name>.cloudflareaccess.com`）になる。
 - Zero Trust に**ログイン方法（IdP）**が 1 つ以上設定されていること。何もなければ既定の **One-time PIN（メールに届くコード）**が使える。
-- Node.js / npm。
+- Node.js と npm。Node.js は 2026-12-09 のセキュリティリリースの修正版以降が要る: 22.x は 22.24.0 以上、24.x は 24.24.0 以上、26.x 以降は 26.15.0 以上。20.x 以前・23.x・25.x はサポート終了で修正版が出ないため使わない。推奨版は `.node-version` に書いてある（`n auto` などで切り替えられる）。
 
 ---
 
