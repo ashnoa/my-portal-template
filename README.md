@@ -22,8 +22,10 @@ Cloudflare Workers で配信する個人ポータルサイトのテンプレー�
 
 ## クイックスタート
 
+Node.js はセキュリティ修正版が要る（22.x は 22.24.0 以上、24.x は 24.24.0 以上、26.x 以降は 26.15.0 以上。20.x 以前・23.x・25.x はサポート終了で修正版が出ないため使わない）。推奨版は `.node-version` を参照。
+
 このテンプレートを使って**自分の Cloudflare** にデプロイする完全な手順は
-[`docs/deploy-to-your-own-cloudflare.md`](./docs/deploy-to-your-own-cloudflare.md) を参照。Node.js 22.24.0 / 24.24.0 / 26.15.0 以上が要る（使う版は `.node-version`）。概略:
+[`docs/deploy-to-your-own-cloudflare.md`](./docs/deploy-to-your-own-cloudflare.md) を参照。概略:
 
 ```bash
 npm install
