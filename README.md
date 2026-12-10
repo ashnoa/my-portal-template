@@ -23,7 +23,7 @@ Cloudflare Workers で配信する個人ポータルサイトのテンプレー�
 ## クイックスタート
 
 このテンプレートを使って**自分の Cloudflare** にデプロイする完全な手順は
-[`docs/deploy-to-your-own-cloudflare.md`](./docs/deploy-to-your-own-cloudflare.md) を参照。概略:
+[`docs/deploy-to-your-own-cloudflare.md`](./docs/deploy-to-your-own-cloudflare.md) を参照。Node.js 22.24.0 / 24.24.0 / 26.15.0 以上が要る（使う版は `.node-version`）。概略:
 
 ```bash
 npm install
